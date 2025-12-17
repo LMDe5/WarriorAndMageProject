@@ -10,6 +10,7 @@ namespace WarriorAndMageProject
     {
         private int rage;
         private int strength;
+        public int Strength { get { return strength; } }
         private const int strengthMultiplier = 20;
 
         public Warrior(int maxHealth, int baseDamage, int strength, string name, Inventory inventory) : base(maxHealth, baseDamage, name, inventory)
@@ -27,6 +28,16 @@ namespace WarriorAndMageProject
         public override void ApplyDamage(int damage)
         {
             throw new NotImplementedException();
+        }
+        public void ApplyStrengthBonus(int value)
+        {
+            strength += value;
+            Console.WriteLine($"Воин получил бонус! Его strength: {strength}");
+        }
+        public void RemoveStrengthBonus(int value)
+        {
+            strength -= value;
+            Console.WriteLine($"strength воина теперь: {strength}");
         }
     }
 }

@@ -47,7 +47,6 @@ namespace WarriorAndMageProject
 
         public override void ApplyDamage(int damage)
         {
-            damage = damage - EquipmentManager.GetArmorPoints();
             base.ApplyDamage(damage);
         }
 

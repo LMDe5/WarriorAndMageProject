@@ -9,7 +9,6 @@ namespace WarriorAndMageProject
     internal class Item
     {
         protected readonly int maxStack;
-
         protected readonly string name;
         protected readonly string description;
 
